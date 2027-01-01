@@ -6,7 +6,7 @@ const memories = [
  ["18.jpeg","My favourite plot twist","You look so serious here. Now I really want to be the one who makes you laugh.",23],
  ["16.jpeg","That wink","One wink and I’ve completely forgotten what I was going to say. Again.",24],
  ["6.jpg","One earbud each?","I’d love to hear whatever you’re listening to. Save the other earbud for me.",6],
- ["12.jpg","A little wish","Whatever made you smile like that, I hope you get a little more of it tomorrow.",14],
+ ["12.png","A little wish","Whatever made you smile like that, I hope you get a little more of it tomorrow.",14],
  ["1.jpg","Peekaboo","You only showed up in half the frame and somehow took over the whole picture.",26],
  ["9.jpg","That little glow","You’re holding a tiny flame, and all I can think about is how bright your eyes are.",12],
  ["11.jpg","A heart for a heart","You made one with your hands. I made one out of photographs for you.",7]
