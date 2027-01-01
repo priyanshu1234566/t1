@@ -9,7 +9,7 @@ const memories = [
  ["12.png","A little wish","Whatever made you smile like that, I hope you get a little more of it tomorrow.",14],
  ["1.jpg","Peekaboo","You only showed up in half the frame and somehow took over the whole picture.",26],
  ["9.jpg","That little glow","You’re holding a tiny flame, and all I can think about is how bright your eyes are.",12],
- ["11.jpg","A heart for a heart","You made one with your hands. I made one out of photographs for you.",7]
+ ["11.png","A heart for a heart","You made one with your hands. I made one out of photographs for you.",7]
 ];
 const asset=p=>p;
 const $=id=>document.getElementById(id), cam=$('camera'), card=$('card'), viewer=$('viewer'), gallery=$('collection'), pic=card.querySelector('img'), lens=cam.querySelector('img'), sound=$('audio');
