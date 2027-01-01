@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#fff3e8">
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <title>Our Memories • For Nayara</title>
+    <link rel="stylesheet" href="./style.css">
+    <body data-state="home">
+        <a class='make' href='./editor.html'>
+            Make yours <span>↗</span>
+        </a>
+        <div class="signature">Priyanshu Kumar</div>
+        <svg width="0" height="0" style="position:absolute">
+            <defs>
+                <g id="heart">
+                    <path fill="currentColor" stroke="none" d="M12 22C8 18 1 14 1 7A5.8 5.8 0 0 1 12 5 5.8 5.8 0 0 1 23 7C23 14 16 19 12 22"/>
+                </g>
+                <g id="shutter">
+                    <path d="M3 6h4l2-3h6l2 3h4q2 0 2 2v11q0 2-2 2H3q-2 0-2-2V8q0-2 2-2Z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                </g>
+            </defs>
+        </svg>
+        <button id="album">
+            <svg viewBox="0 0 24 24">
+                <path d="M6 17l-3-1L6 2l13 3-.6 3M8 8h13v14H8zM9 17l4-4 3 3 2-2 3 3M9 19h11"/>
+            </svg>
+            <span>Album</span>
+            <b id="count">0 / 10</b>
+        </button>
+        <button id="audio" aria-label="Camera sounds" aria-pressed="true">
+            <svg viewBox="0 0 24 24">
+                <path d="M3 9h4l6-5v16l-6-5H3Z"/>
+                <path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/>
+            </svg>
+        </button>
+        <header>
+            <h1>
+                Our <em>Memories</em>
+            </h1>
+            <div>
+                <i></i>for Nayara 
+                <svg viewBox="0 0 24 24">
+                    <use href="#heart"/>
+                </svg>
+                <i></i>
+            </div>
+        </header>
+        <aside id="scraps">
+            <div class="print left">
+                <img alt="">
+                <span>sunshine</span>
+                <svg viewBox="0 0 24 24">
+                    <use href="#heart"/>
+                </svg>
+            </div>
+            <div class="print right">
+                <img alt="">
+                <span>that smile</span>
+                <svg viewBox="0 0 24 24">
+                    <use href="#heart"/>
+                </svg>
+            </div>
+            <svg class="loop" viewBox="0 0 150 90">
+                <path d="M6 10C15 50 95 84 88 37S21 63 135 65m-15-12 16 12-15 12"/>
+            </svg>
+            <svg class="love" viewBox="0 0 100 90">
+                <path d="M48 75C26 54 4 12 27 9Q45 6 50 37C92-23 108 33 47 79M68 68l15-7M69 76l18 2"/>
+            </svg>
+        </aside>
+        <main>
+            <button id="camera" aria-label="Take a photo. Drag to turn camera">
+                <img draggable="false" alt="Pink and ivory instant camera with a heart charm">
+                <div id="slot">
+                    <div id="paper"></div>
+                </div>
+            </button>
+            <section id="viewer" hidden>
+                <button id="card">
+                    <span class="print front">
+                        <img alt="" draggable="false">
+                        <span id="caption"></span>
+                    </span>
+                    <span class="print back">
+                        <small id="number"></small>
+                        <strong>Dear Rashiii,</strong>
+                        <span id="note"></span>
+                        <svg viewBox="0 0 24 24">
+                            <use href="#heart"/>
+                        </svg>
+                    </span>
+                </button>
+            </section>
+            <section id="collection" hidden></section>
+        </main>
+        <footer>
+            <div id="hint" aria-live="polite"></div>
+            <button id="action"></button>
+            <button id="second"></button>
+        </footer>
+        <div id="light"></div>
+        <script src="./app.js"></script>
+    </body>
+</html>
